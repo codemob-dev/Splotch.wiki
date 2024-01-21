@@ -90,5 +90,5 @@ More information on the [HarmonyX wiki](https://github.com/BepInEx/HarmonyX/wiki
 # Debug.Log
 Unlike BepInEx, Splotch uses Unity's built-in logging system. Doorstop automatically redirects the log files to `output-log.txt` for easy access.
 
-> ![NOTE]
+> [!NOTE]
 > This wiki may not be formatted well or contain all information on Splotch. Feel free to contact me on discord at @Codemob or submit a pull request to edit this wiki if anything is missing.
