@@ -35,7 +35,7 @@ namespace SplotchModTemplate
     {
         public override void OnLoad()
         {
-            Debug.Log("Hello Bopl Battle!");
+            Logger.Log("Hello Bopl Battle!");
             harmony.PatchAll(typeof(BasicPatch));
         }
     }
@@ -73,22 +73,22 @@ namespace SplotchModTemplate
         [HarmonyPrefix]
         public static void AbilityEnter()
         {
-            Debug.Log("Entered ability!");
+            Logger.Log("Entered ability!");
         }
 
         [HarmonyPatch(nameof(Ability.ExitAbility))]
         [HarmonyPrefix]
         public static void AbilityExit()
         {
-            Debug.Log("Exited ability!");
+            Logger.Log("Exited ability!");
         }
     }
 }
 ```
 More information on the [HarmonyX wiki](https://github.com/BepInEx/HarmonyX/wiki)
 
-# Debug.Log
-Unlike BepInEx, Splotch uses Unity's built-in logging system. Doorstop automatically redirects the log files to `output-log.txt` for easy access.
+# Logger.Log
+~~Unlike BepInEx,~~ Splotch uses a custom logging system. It will first, if console is enabled in the config YAML, output to the console then uses Debug.Log which has Doorstop automatically redirect the log to `output-log.txt` for easy access.
 
 > [!NOTE]
-> This wiki may not be formatted well or contain all information on Splotch. Feel free to contact me on discord at @Codemob or submit a pull request to edit this wiki if anything is missing.
+> This wiki may not be formatted well or contain all information on Splotch. Feel free to contact me on discord at @Codemob (or @Wackymoder) or submit a pull request to edit this wiki if anything is missing.
