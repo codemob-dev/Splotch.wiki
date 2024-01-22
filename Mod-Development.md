@@ -36,17 +36,17 @@ namespace SplotchModTemplate
         public override void OnLoad()
         {
             Logger.Log("Hello Bopl Battle!");
-            harmony.PatchAll(typeof(BasicPatch));
+            Harmony.PatchAll(typeof(BasicPatch));
         }
     }
 }
 ```
 
-### `SplotchMod.modInfo`
+### `SplotchMod.ModInfo`
 
 Contains the `attributes` section of your `modinfo.yaml` file.
 
-### `SplotchMod.harmony`
+### `SplotchMod.Harmony`
 
 An instance of `HarmonyLib.Harmony` pre-instantized with your mod id. Always use this when patching classes.
 
