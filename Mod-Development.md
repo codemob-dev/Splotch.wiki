@@ -50,6 +50,29 @@ Contains the `attributes` section of your `modinfo.yaml` file.
 
 An instance of `HarmonyLib.Harmony` pre-instantized with your mod id. Always use this when patching classes.
 
+# The Event System
+Splotch comes with an event system to make modding easier. To create an event class you must call `EventManager.RegisterEventListener` with a static class as the parameter. Any eventHandler function must be static and have an `Event` as their only parameter.
+
+Example:
+```c#
+public override void OnLoad()
+{
+    EventManager.RegisterEventListener(typeof(EventListener));
+
+}
+
+// ...
+
+public static class EventListener
+{
+    [EventHandler]
+    public static void OnPlayerDeath(PlayerDeathEvent deathEvent)
+    {
+        Logger.Log($"Player {deathEvent.GetPlayer().Color.name} died of {deathEvent.GetCauseOfDeath()}!");
+    }
+}
+```
+
 # Harmony Patches
 
 > [!CAUTION]
