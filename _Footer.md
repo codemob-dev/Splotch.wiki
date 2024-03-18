@@ -1,1 +1,1 @@
-## Splotch - Modding for bopl battle!
+Enjoy your mods!
