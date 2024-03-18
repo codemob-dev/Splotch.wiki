@@ -5,7 +5,7 @@ Splotch is a modding tool for Modding Bopl Battle. Follow the steps below to ins
 ## Installation Steps
 
 1. **Download the Latest Release**:
-   - Visit the [official Splotch website](https://splotch.example.com) or repository to download the latest release.
+   - Visit the [Releases Page](github link here) to download the latest release.
    - Ensure compatibility with your version of Bopl Battle.
 
 2. **Extract Files into the Bopl Battle Directory**:
