@@ -1,6 +1,6 @@
 # Splotch Installation Guide
 
-Splotch is a modding tool for enhancing the gameplay experience in Bopl Battle. Follow the steps below to install Splotch and begin modding your game.
+Splotch is a modding tool for Modding Bopl Battle. Follow the steps below to install Splotch and begin modding your game.
 
 ## Installation Steps
 
@@ -8,9 +8,9 @@ Splotch is a modding tool for enhancing the gameplay experience in Bopl Battle. 
    - Visit the [official Splotch website](https://splotch.example.com) or repository to download the latest release.
    - Ensure compatibility with your version of Bopl Battle.
 
-2. **Extract Files into Game Directory**:
-   - Extract the contents of the downloaded release into the game files directory of Bopl Battle.
-   - This typically involves extracting files into the root directory where the game executable is located.
+2. **Extract Files into the Bopl Battle Directory**:
+   - Extract **ALL OF** the contents of the downloaded release into the game files directory of Bopl Battle. 
+   - The files are located at `C:\Program Files (x86)\Steam\steamapps\common\Bopl Battle\`
 
 3. **Generate Mod Folder**:
    - Start the game after extracting the files.
