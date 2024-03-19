@@ -114,4 +114,4 @@ More information on the [HarmonyX wiki](https://github.com/BepInEx/HarmonyX/wiki
 ~~Unlike BepInEx,~~ Splotch uses a custom logging system. It will first, if console is enabled in the config YAML, output to the console then uses Debug.Log which has Doorstop automatically redirect the log to `output-log.txt` for easy access.
 
 > [!NOTE]
-> This wiki may not be formatted well or contain all information on Splotch. Feel free to contact me on discord at @Codemob (or @Wackymoder) or submit a pull request to edit this wiki if anything is missing.
+> This wiki may not be formatted well or contain all information on Splotch. Feel free to contact me on discord at @Codemob (or @Wackymoder ( or @abstractmelon)) or submit a pull request to edit this wiki if anything is missing.
