@@ -9,6 +9,7 @@ Splotch's primary objective is to provide a robust modding framework, achieved t
 - [Installation Guide](installation)
 - [Mod Creation Tutorial](Mod-Development)
 - [Events & API's](events-and-api)
+- [About Splotch](About-Splotch)
 - [Roadmap](roadmap)
 - [Contributing Guidelines](contributing)
 - [Help and Support](help)
