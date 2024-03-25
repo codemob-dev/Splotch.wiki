@@ -1,0 +1,1 @@
+Splotch is a mod loader/manger for bopl battle. Is is meant to be bepinex but for bopl battle.
